@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Cici Davila | Fabrication and Media Design Portfolio</title>
+<style>
+  :root {
+    --ink: #1d2140;
+    --muted: #525873;
+    --paper: #fbf4e4;
+    --panel: #fffcf3;
+    --line: #e9dfc6;
+    --teal: #8fd3c8;
+    --magenta: #f0a3c0;
+    --gold: #f7d98b;
+    --blue: #9db4f0;
+    --link: #3c539e;
+    --link-hover: #a63b68;
+  }
+
+  * { box-sizing: border-box; }
+
+  html { scroll-behavior: smooth; }
+
+  body {
+    margin: 0;
+    background: var(--paper);
+    color: var(--ink);
+    font-family: Georgia, "Times New Roman", serif;
+    font-size: 1.125rem;
+    line-height: 1.7;
+  }
+
+  h1, h2, h3, nav, .tag {
+    font-family: "Avenir Next", "Segoe UI", Helvetica, Arial, sans-serif;
+  }
+
+  a { color: var(--link); text-underline-offset: 3px; }
+  a:hover { color: var(--link-hover); }
+  a:focus-visible {
+    outline: 3px solid var(--gold);
+    outline-offset: 3px;
+    border-radius: 2px;
+  }
+
+  .swatches {
+    display: flex;
+    height: 14px;
+  }
+  .swatches span { flex: 1; }
+  .swatches span:nth-child(1) { background: var(--teal); }
+  .swatches span:nth-child(2) { background: var(--magenta); }
+  .swatches span:nth-child(3) { background: var(--gold); }
+  .swatches span:nth-child(4) { background: var(--blue); }
+
+  .wrap {
+    max-width: 760px;
+    margin: 0 auto;
+    padding: 0 1.5rem;
+  }
+
+  header { padding: 3.5rem 0 2rem; }
+
+  header .course {
+    margin: 0 0 0.5rem;
+    color: var(--muted);
+    font-family: "Avenir Next", "Segoe UI", Helvetica, Arial, sans-serif;
+    font-size: 1rem;
+  }
+
+  h1 {
+    margin: 0 0 1.25rem;
+    font-size: clamp(2.75rem, 9vw, 4.75rem);
+    line-height: 1.02;
+    letter-spacing: -0.03em;
+  }
+
+  nav {
+    display: flex;
+    gap: 1.5rem;
+    padding: 0.9rem 0;
+    border-top: 1px solid var(--line);
+    border-bottom: 1px solid var(--line);
+    font-size: 1rem;
+    font-weight: 600;
+  }
+  nav a { text-decoration: none; color: var(--ink); }
+  nav a:hover { color: var(--link-hover); text-decoration: underline; }
+
+  section { padding: 2.5rem 0 0.5rem; }
+
+  h2 {
+    margin: 0 0 1rem;
+    font-size: 1.75rem;
+    letter-spacing: -0.01em;
+  }
+
+  p { margin: 0 0 1rem; max-width: 65ch; }
+
+  .project {
+    background: var(--panel);
+    border: 1px solid var(--line);
+    border-left: 8px solid var(--magenta);
+    border-radius: 6px;
+    padding: 1.5rem 1.75rem;
+  }
+  .project h3 {
+    margin: 0;
+    font-size: 1.6rem;
+  }
+  .project .tag {
+    display: inline-block;
+    margin-bottom: 0.5rem;
+    color: var(--link-hover);
+    font-size: 0.95rem;
+    font-weight: 700;
+  }
+
+  .weekly {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: grid;
+    gap: 1rem;
+  }
+  .weekly li {
+    background: var(--panel);
+    border: 1px solid var(--line);
+    border-radius: 6px;
+    padding: 1.25rem 1.75rem;
+  }
+  .weekly li:nth-child(1) { border-left: 8px solid var(--teal); }
+  .weekly li:nth-child(2) { border-left: 8px solid var(--blue); }
+  .weekly h3 {
+    margin: 0 0 0.35rem;
+    font-size: 1.25rem;
+  }
+  .weekly p { margin: 0; }
+
+  footer {
+    margin-top: 3rem;
+    padding: 1.5rem 0 2.5rem;
+    border-top: 1px solid var(--line);
+    color: var(--muted);
+    font-family: "Avenir Next", "Segoe UI", Helvetica, Arial, sans-serif;
+    font-size: 0.95rem;
+  }
+
+  @media (max-width: 520px) {
+    body { font-size: 1.05rem; }
+    nav { gap: 1rem; }
+    .project, .weekly li { padding: 1.1rem 1.25rem; }
+  }
+</style>
+</head>
+<body>
+
+<div class="swatches" aria-hidden="true">
+  <span></span><span></span><span></span><span></span>
+</div>
+
+<div class="wrap">
+  <header>
+    <p class="course">Fabrication and Media Design (HNPG018)</p>
+    <h1>Cici Davila</h1>
+    <p>This page serves as a portfolio for my work done in Fabrication and Media Design (HNPG018). This includes my final project for the course, as well as a few other weekly assignments done for the class.</p>
+  </header>
+
+  <nav aria-label="Page sections">
+    <a href="#final-project">Final Project</a>
+    <a href="#weekly-work">Weekly Work</a>
+  </nav>
+
+  <main>
+    <section id="final-project">
+      <h2>Final Project</h2>
+      <div class="project">
+        <h3><a href="https://github.com/cdavi167/Final-Project" target="_blank" rel="noopener noreferrer">Personality Color Quiz</a></h3>
+      </div>
+    </section>
+
+    <section id="weekly-work">
+      <h2>Weekly Work</h2>
+      <ul class="weekly">
+        <li>
+          <h3><a href="https://github.com/UCR-Library-Honors-Ignition-Seminar/ucr-library-honors-ignition-seminar-week-1-design-and-textil-cdavi167/tree/main" target="_blank" rel="noopener noreferrer">Week 1: 2D Design &amp; Textile Foundations</a></h3>
+          <p>A repo showcasing my assignment including a sewn wire organizer and laser-engraved wood boards.</p>
+        </li>
+        <li>
+          <h3><a href="https://github.com/UCR-Library-Honors-Ignition-Seminar/ucr-library-honors-ignition-seminar-week-6-creative-code-ass-cdavi167/tree/main" target="_blank" rel="noopener noreferrer">Week 6: Creative Code &amp; Games</a></h3>
+          <p>A repo showcasing my Bitsy game made by me. You travel through different phases of the same room, solving puzzles to progress through the game.</p>
+        </li>
+      </ul>
+    </section>
+  </main>
+
+  <footer>
+    &copy; Cici Davila &mdash; Fabrication and Media Design (HNPG018)
+  </footer>
+</div>
+
+</body>
+</html>
